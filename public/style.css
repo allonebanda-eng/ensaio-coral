@@ -183,6 +183,8 @@ select:focus-visible,
   padding: 6px 0;
 }
 
+.col-id:empty { background: none !important; }
+
 .col-letra {
   color: var(--texto);
   font-size: 1.05rem;
@@ -257,6 +259,7 @@ select:focus-visible,
   }
 
   .col-id::before { content: "Trecho "; font-weight: 400; }
+  .col-id:empty { display: none; }
 
   .col-letra {
     font-size: 1.1rem;

@@ -5,82 +5,76 @@
       "titulo": "Cantai que o Salvador Chegou",
       "lider": "Danilo",
       "tomLider": "E",
-      "trechos": [
+      "letraArquivo": "letras/Cantai que o Salvador Chegou.txt",
+      "audios": [
         {
-          "id": 1,
-          "letra": "",
-          "letraArquivo": "letras/Cantai que o Salvador Chegou.txt",
-          "audios": [
-            {
-              "naipe": "tenor",
-              "tom": "Lá",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-la.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Lá",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-la.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Lá",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-la.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Lá",
-              "rotulo": "Uníssono",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/outras-la-unissono.mp3"
-            },
-            {
-              "naipe": "tenor",
-              "tom": "Mi",
-              "rotulo": "gravação de 15/08",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-mi-1508.mp3"
-            },
-            {
-              "naipe": "tenor",
-              "tom": "Mi",
-              "rotulo": "gravação de 24/11",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-mi-2411.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Mi",
-              "rotulo": "gravação de 15/08",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-mi-1508.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Mi",
-              "rotulo": "gravação de 24/11",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-mi-2411.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Mi",
-              "rotulo": "gravação de 15/08",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-mi-1508.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Mi",
-              "rotulo": "gravação de 24/11",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-mi-2411.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Mi",
-              "rotulo": "Uníssono · gravação de 15/08",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/outras-mi-1508-unissono.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Mi",
-              "rotulo": "Uníssono · gravação de 24/11",
-              "arquivo": "audio/cantai-que-o-salvador-chegou/outras-mi-2411-unissono.mp3"
-            }
-          ]
+          "naipe": "tenor",
+          "tom": "Lá",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-la.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Lá",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-la.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Lá",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-la.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Lá",
+          "rotulo": "Uníssono",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/outras-la-unissono.mp3"
+        },
+        {
+          "naipe": "tenor",
+          "tom": "Mi",
+          "rotulo": "gravação de 15/08",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-mi-1508.mp3"
+        },
+        {
+          "naipe": "tenor",
+          "tom": "Mi",
+          "rotulo": "gravação de 24/11",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/tenor-mi-2411.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Mi",
+          "rotulo": "gravação de 15/08",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-mi-1508.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Mi",
+          "rotulo": "gravação de 24/11",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/contralto-mi-2411.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Mi",
+          "rotulo": "gravação de 15/08",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-mi-1508.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Mi",
+          "rotulo": "gravação de 24/11",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/soprano-mi-2411.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Mi",
+          "rotulo": "Uníssono · gravação de 15/08",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/outras-mi-1508-unissono.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Mi",
+          "rotulo": "Uníssono · gravação de 24/11",
+          "arquivo": "audio/cantai-que-o-salvador-chegou/outras-mi-2411-unissono.mp3"
         }
       ]
     },
@@ -89,34 +83,28 @@
       "titulo": "O Filho de Deus",
       "lider": "Danilo",
       "tomLider": "A",
-      "trechos": [
+      "letraArquivo": "letras/O filho de Deus.txt",
+      "audios": [
         {
-          "id": 1,
-          "letra": "",
-          "letraArquivo": "letras/O filho de Deus.txt",
-          "audios": [
-            {
-              "naipe": "tenor",
-              "tom": "Lá",
-              "arquivo": "audio/o-filho-de-deus/tenor-la.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Lá",
-              "arquivo": "audio/o-filho-de-deus/contralto-la.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Lá",
-              "arquivo": "audio/o-filho-de-deus/soprano-la.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Lá",
-              "rotulo": "Todos",
-              "arquivo": "audio/o-filho-de-deus/outras-la-todos.mp3"
-            }
-          ]
+          "naipe": "tenor",
+          "tom": "Lá",
+          "arquivo": "audio/o-filho-de-deus/tenor-la.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Lá",
+          "arquivo": "audio/o-filho-de-deus/contralto-la.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Lá",
+          "arquivo": "audio/o-filho-de-deus/soprano-la.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Lá",
+          "rotulo": "Todos",
+          "arquivo": "audio/o-filho-de-deus/outras-la-todos.mp3"
         }
       ]
     },
@@ -125,40 +113,34 @@
       "titulo": "Eis dos Anjos",
       "lider": "Mari",
       "tomLider": "D",
-      "trechos": [
+      "letraArquivo": "letras/Eis dos Anjos.txt",
+      "audios": [
         {
-          "id": 1,
-          "letra": "",
-          "letraArquivo": "letras/Eis dos Anjos.txt",
-          "audios": [
-            {
-              "naipe": "tenor",
-              "tom": "Ré",
-              "arquivo": "audio/eis-dos-anjos/tenor-re.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Ré",
-              "arquivo": "audio/eis-dos-anjos/contralto-re.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Ré",
-              "arquivo": "audio/eis-dos-anjos/soprano-re.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Ré",
-              "rotulo": "Coral Altomonte",
-              "arquivo": "audio/eis-dos-anjos/outras-re-coral-altomonte.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Ré",
-              "rotulo": "Todos",
-              "arquivo": "audio/eis-dos-anjos/outras-re-todos.mp3"
-            }
-          ]
+          "naipe": "tenor",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/tenor-re.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/contralto-re.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/soprano-re.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Ré",
+          "rotulo": "Coral Altomonte",
+          "arquivo": "audio/eis-dos-anjos/outras-re-coral-altomonte.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Ré",
+          "rotulo": "Todos",
+          "arquivo": "audio/eis-dos-anjos/outras-re-todos.mp3"
         }
       ]
     },
@@ -167,34 +149,28 @@
       "titulo": "Ó Noite Santa",
       "lider": "Rafa",
       "tomLider": "F",
-      "trechos": [
+      "letraArquivo": "letras/O noite Santa.txt",
+      "audios": [
         {
-          "id": 1,
-          "letra": "",
-          "letraArquivo": "letras/O noite Santa.txt",
-          "audios": [
-            {
-              "naipe": "tenor",
-              "tom": "Fá",
-              "arquivo": "audio/o-noite-santa/tenor-fa.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Fá",
-              "arquivo": "audio/o-noite-santa/contralto-fa.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Fá",
-              "arquivo": "audio/o-noite-santa/soprano-fa.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Fá",
-              "rotulo": "Todos",
-              "arquivo": "audio/o-noite-santa/outras-fa-todos.mp3"
-            }
-          ]
+          "naipe": "tenor",
+          "tom": "Fá",
+          "arquivo": "audio/o-noite-santa/tenor-fa.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Fá",
+          "arquivo": "audio/o-noite-santa/contralto-fa.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Fá",
+          "arquivo": "audio/o-noite-santa/soprano-fa.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Fá",
+          "rotulo": "Todos",
+          "arquivo": "audio/o-noite-santa/outras-fa-todos.mp3"
         }
       ]
     },
@@ -203,56 +179,50 @@
       "titulo": "Ó Vinde Adoremos",
       "lider": "Rafa",
       "tomLider": "B",
-      "trechos": [
+      "letraArquivo": "letras/O vinde adoremos.txt",
+      "audios": [
         {
-          "id": 1,
-          "letra": "",
-          "letraArquivo": "letras/O vinde adoremos.txt",
-          "audios": [
-            {
-              "naipe": "tenor",
-              "rotulo": "tom não informado",
-              "arquivo": "audio/o-vinde-adoremos/tenor.mp3"
-            },
-            {
-              "naipe": "tenor",
-              "tom": "Lá",
-              "arquivo": "audio/o-vinde-adoremos/tenor-la.mp3"
-            },
-            {
-              "naipe": "contralto",
-              "tom": "Lá",
-              "arquivo": "audio/o-vinde-adoremos/contralto-la.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Lá",
-              "arquivo": "audio/o-vinde-adoremos/soprano-la.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Lá",
-              "rotulo": "Contralto + Soprano",
-              "arquivo": "audio/o-vinde-adoremos/outras-la-contralto-soprano.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Lá",
-              "rotulo": "Uníssono",
-              "arquivo": "audio/o-vinde-adoremos/outras-la-unissono.mp3"
-            },
-            {
-              "naipe": "soprano",
-              "tom": "Mi",
-              "arquivo": "audio/o-vinde-adoremos/soprano-mi.mp3"
-            },
-            {
-              "naipe": "outras",
-              "tom": "Mi",
-              "rotulo": "Uníssono",
-              "arquivo": "audio/o-vinde-adoremos/outras-mi-unissono.mp3"
-            }
-          ]
+          "naipe": "tenor",
+          "rotulo": "tom não informado",
+          "arquivo": "audio/o-vinde-adoremos/tenor.mp3"
+        },
+        {
+          "naipe": "tenor",
+          "tom": "Lá",
+          "arquivo": "audio/o-vinde-adoremos/tenor-la.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Lá",
+          "arquivo": "audio/o-vinde-adoremos/contralto-la.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Lá",
+          "arquivo": "audio/o-vinde-adoremos/soprano-la.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Lá",
+          "rotulo": "Contralto + Soprano",
+          "arquivo": "audio/o-vinde-adoremos/outras-la-contralto-soprano.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Lá",
+          "rotulo": "Uníssono",
+          "arquivo": "audio/o-vinde-adoremos/outras-la-unissono.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Mi",
+          "arquivo": "audio/o-vinde-adoremos/soprano-mi.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Mi",
+          "rotulo": "Uníssono",
+          "arquivo": "audio/o-vinde-adoremos/outras-mi-unissono.mp3"
         }
       ]
     }

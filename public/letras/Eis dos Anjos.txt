@@ -1,39 +1,48 @@
+[ID1]
 Eis dos anjos, a harmonia
 Cantam glória ao Rei Jesus
 Paz aos homens! Que alegria!
 Paz com Deus em plena luz
 
+[ID2]
 Ouçam, povos exultantes
 Ergam hinos triunfantes
 Aclamando o seu Senhor
 Nasce Cristo, o Redentor
 
+[ID3]
 Toda a Terra eos altos céus
 Cantem sempre glória a Deus!
 
+[ID4]
 Cristo, eternamente honrado
 Do seu trono se ausentou
 E entre nós foi humanado
 Deus conosco se mostrou
 
+[ID5]
 Que gloriosa divindade!
 Que sublime humanidade!
 Salve, glória de Israel
 Luz do mundo, Emanuel!
 
+[ID6]
 Toda a Terra e os altos céus
 Cantem sempre glória a Deus!
 
+[ID7]
 Cante o povo resgatado
 Glória à Deus, Senhor da paz
 Pois, em Cristo revelado
 Vida e luz ao mundo traz
 
+[ID8]
 Nasce, a fim de renascermos
 Vive, para revivermos
 Rei, profeta e salvador!
 Louvem todos, o Senhor!
 
+[ID9]
 Toda a Terra e os altos céus
 Cantem sempre glória a Deus!
 

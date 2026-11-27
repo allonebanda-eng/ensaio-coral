@@ -97,3 +97,11 @@ public/                      o site em si
   data/musicas.json          músicas, letras, IDs e áudios
   audio/                     arquivos de áudio
 ```
+
+## Dividindo a letra em trechos (IDs)
+
+1. No `.txt` da letra, escreva cada marcador sozinho numa linha: `[ID1]`, `[ID2]`… Tudo que estiver entre `[colchetes]` é só anotação e **não aparece no site**.
+2. Nos áudios, termine o nome com o mesmo ID: `Tenor Lá_ID1.mp3`, `Soprano Mi_ID2.mp3`, `Uníssono_ID3.mp3`.
+3. Coloque os áudios em `public/audio/<id-da-música>/` e faça commit/push. A publicação gera sozinha o índice (`scripts/gerar-audios.js`) e o site põe cada áudio na linha do mesmo ID.
+
+O script reconhece naipe (Tenor, Contralto, Soprano; dois naipes ou "Uníssono"/"Todos" vão para *Outras faixas*) e tom (Dó, Ré, Mi, Fá, Sol, Lá, Si, com # ou b) pelo nome do arquivo. Sem tom no nome, o áudio aparece em todos os tons. Áudios sem `_ID` continuam sendo listados em `musicas.json` e aparecem na linha "Música inteira".

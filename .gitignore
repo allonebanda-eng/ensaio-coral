@@ -140,3 +140,6 @@ dist
 
 # Documento com as letras (não enviar ao GitHub; use public/letras/*.txt)
 letras.docx
+
+# gerado automaticamente a cada publicação
+public/data/audios-por-trecho.json

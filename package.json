@@ -4,6 +4,8 @@
   "description": "Letras de músicas por trecho com os áudios de cada naipe do coral",
   "main": "server.js",
   "scripts": {
+    "gerar": "node scripts/gerar-audios.js",
+    "prestart": "node scripts/gerar-audios.js",
     "start": "node server.js"
   },
   "dependencies": {

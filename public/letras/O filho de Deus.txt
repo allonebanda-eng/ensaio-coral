@@ -1,3 +1,4 @@
+[ID1]
 Vinde e cantemos
 A esperança
 Hoje transborda
@@ -6,6 +7,7 @@ Eis que uma luz brilhou
 Nasceu o Salvador
 O Filho de Deus
 
+[ID2]
 Aleluia
 Aleluia
 Aleluia
@@ -15,6 +17,7 @@ Aleluia
 Aleluia
 O Filho de Deus
 
+[ID3]
 Vinde e cantemos
 A esperança
 Hoje transborda
