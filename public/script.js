@@ -192,9 +192,6 @@ function montarTrechos(musica, texto) {
   }
 
   const resultado = [];
-  if (inteiros.length > 0) {
-    resultado.push({ id: '', letra: '', rotulo: 'Música inteira', audios: inteiros });
-  }
   blocos.forEach((bloco) => {
     resultado.push({
       id: bloco.id,
