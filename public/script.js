@@ -9,8 +9,7 @@ const NAIPES = [
   { chave: 'tenor',     nome: 'Tenor' },
   { chave: 'contralto', nome: 'Contralto' },
   { chave: 'soprano',   nome: 'Soprano' },
-  { chave: 'outras',    nome: 'Outras faixas' },
-  { chave: 'original',  nome: 'Original' }
+  { chave: 'outras',    nome: 'Outras faixas' }
 ];
 
 // Elementos da página
@@ -21,6 +20,8 @@ const mensagem    = document.getElementById('mensagem');
 const tabela      = document.getElementById('tabela');
 const linhas      = document.getElementById('linhas');
 const infoMusica  = document.getElementById('info-musica');
+const areaOriginal   = document.getElementById('area-original');
+const playerOriginal = document.getElementById('player-original');
 
 // Cifra -> nome em solfejo (o tom do líder pode ser escrito como "E" ou "Mi")
 const SOLFEJO = { C: 'Dó', D: 'Ré', E: 'Mi', F: 'Fá', G: 'Sol', A: 'Lá', B: 'Si' };
@@ -145,7 +146,29 @@ async function abrirMusica(musica) {
   tomAtual = acharTomDoLider(musica, tons) || (tons.length > 0 ? tons[0] : null);
 
   desenharTons(tons);
+  desenharOriginal(musica);
   desenharTabela();
+}
+
+// Player(s) da versão original, no topo (arquivos *_original e áudios com naipe "original")
+function desenharOriginal(musica) {
+  const lista = (musica.audios || []).concat(audiosPorTrecho[musica.id] || [])
+    .filter((a) => a.naipe === 'original');
+  playerOriginal.innerHTML = '';
+  areaOriginal.hidden = lista.length === 0;
+  lista.forEach((info) => {
+    const audio = document.createElement('audio');
+    audio.controls = true;
+    audio.preload = 'none';
+    audio.src = info.arquivo;
+    if (lista.length > 1 && info.rotulo) {
+      const r = document.createElement('span');
+      r.className = 'rotulo';
+      r.textContent = info.rotulo;
+      playerOriginal.appendChild(r);
+    }
+    playerOriginal.appendChild(audio);
+  });
 }
 
 // Lê a letra: de um arquivo .txt ("letraArquivo") ou do próprio JSON ("letra")
@@ -182,8 +205,9 @@ function dividirPorMarcadores(texto) {
 
 // Monta as linhas da tabela: { id, letra, audios, aviso?, rotulo? }
 function montarTrechos(musica, texto) {
-  const inteiros = musica.audios || [];                       // áudios da música inteira
-  const indexados = audiosPorTrecho[musica.id] || [];         // áudios _IDn
+  const semOriginal = (a) => a.naipe !== 'original';           // o original vai para o topo
+  const inteiros = (musica.audios || []).filter(semOriginal);  // áudios da música inteira
+  const indexados = (audiosPorTrecho[musica.id] || []).filter(semOriginal);  // áudios _IDn
   const blocos = dividirPorMarcadores(texto);
 
   // Letra sem marcadores: um bloco só, com todos os áudios

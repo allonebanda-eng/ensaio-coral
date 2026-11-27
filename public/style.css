@@ -117,6 +117,18 @@ select:focus-visible,
 .info-musica[hidden] { display: none; }
 .info-musica strong { color: var(--texto); }
 
+/* Player da versão original, no topo: barra de tempo larga para pular para o trecho */
+.campo-original { flex: 1 1 320px; max-width: 560px; }
+.player-original { display: flex; flex-direction: column; gap: 6px; }
+.player-original audio {
+  width: 100%;
+  height: 44px;
+  border-radius: 999px;
+  border: 2px solid var(--original);
+  background: transparent;
+}
+.player-original .rotulo { font-size: 0.75rem; color: var(--texto-suave); }
+
 /* Estrela no botão do tom do líder */
 .botao-tom .estrela { color: #fbbf24; margin-left: 6px; }
 
@@ -140,7 +152,7 @@ select:focus-visible,
 
 .linha {
   display: grid;
-  grid-template-columns: 52px minmax(280px, 2fr) repeat(5, minmax(0, 1fr));
+  grid-template-columns: 52px minmax(280px, 2fr) repeat(4, minmax(0, 1fr));
   gap: 12px;
   align-items: start;
   padding: 14px 12px;

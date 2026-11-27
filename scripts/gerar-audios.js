@@ -1,5 +1,5 @@
 // Lê as pastas public/audio/<musica>/ e gera public/data/audios-por-trecho.json.
-// Só entram arquivos cujo nome termina com _ID<número>, por exemplo:
+// Entram arquivos cujo nome termina com _ID<número> (um trecho) ou _original (a versão original), por exemplo:
 //   "Tenor (Lá)_ID1.mp3"   "Soprano Mi_ID2.mp3"   "Uníssono_ID3.m4a"
 // Do nome, o script descobre o naipe, o tom (se houver) e o número do trecho.
 // Roda sozinho na publicação do GitHub; no seu computador: npm run gerar
@@ -21,6 +21,14 @@ function simplificar(texto) {
 // Descobre naipe, tom, trecho e rótulo a partir do nome do arquivo
 function interpretar(nomeArquivo) {
   const base = nomeArquivo.replace(EXTENSOES, '');
+
+  // Versão original da música: nome termina em _original (vale para a música inteira)
+  const achouOriginal = base.match(/[\s_-]*original\s*$/i);
+  if (achouOriginal) {
+    const semId = base.slice(0, achouOriginal.index).trim();
+    return { naipe: 'original', tom: '', trecho: 0, rotulo: '', semId };
+  }
+
   const achouId = base.match(/[\s_-]*ID\s*(\d+)\s*$/i);
   if (!achouId) return null;                       // sem _IDn no final: ignora
 
