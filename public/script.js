@@ -213,7 +213,7 @@ function desenharTabela() {
 function carregarLetra(elemento, caminho) {
   elemento.textContent = 'Carregando letra…';
   elemento.classList.add('sem-letra');
-  fetch(caminho, { cache: 'no-cache' })
+  fetch(encodeURI(caminho), { cache: 'no-cache' })   // encodeURI: aceita espaços e acentos no nome
     .then((resposta) => {
       if (!resposta.ok) throw new Error('HTTP ' + resposta.status);
       return resposta.text();

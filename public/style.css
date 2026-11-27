@@ -140,7 +140,7 @@ select:focus-visible,
 
 .linha {
   display: grid;
-  grid-template-columns: 52px minmax(200px, 1.3fr) repeat(5, minmax(0, 1fr));
+  grid-template-columns: 52px minmax(280px, 2fr) repeat(5, minmax(0, 1fr));
   gap: 12px;
   align-items: start;
   padding: 14px 12px;
@@ -229,6 +229,14 @@ select:focus-visible,
   border-radius: 999px;
   border: 2px solid currentColor;  /* contorno na cor do naipe */
   background: transparent;
+}
+
+/* No computador, os players acompanham a rolagem quando a letra é longa */
+@media (min-width: 1101px) {
+  .linha:not(.cabecalho) .celula {
+    position: sticky;
+    top: 176px;
+  }
 }
 
 /* ---------- Celular e telas pequenas: cada trecho vira um cartão ---------- */
