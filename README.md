@@ -30,6 +30,8 @@ Abra http://localhost:3000
     {
       "id": "cantai",
       "titulo": "Cantai que o Salvador Chegou",
+      "lider": "Danilo",
+      "tomLider": "E",
       "trechos": [
         {
           "id": 1,
@@ -53,10 +55,10 @@ Regras:
 - **`naipe`** pode ser `tenor`, `contralto`, `soprano`, `outras` ou `original`.
 - **`tom`** é opcional. Os botões de tom aparecem sozinhos a partir dos tons que você usar (Lá, Mi, Ré…). Um áudio **sem** `tom` (como a faixa Original) aparece em todos os tons. Se nenhum áudio da música tiver tom, o seletor some.
 - **`rotulo`** é o texto pequeno acima do player. Use em `outras` (ex.: "Uníssono", "Contralto + Soprano"). Para ter mais de um áudio na mesma célula, basta repetir o `naipe` com outro `arquivo` (e, se quiser, um `rotulo`).
-- **`letra`** é uma lista; cada item é uma linha do trecho.
+- **`lider`** e **`tomLider`** (opcionais) aparecem no topo da música. O tom pode ser escrito como cifra (`E`, `F#`) ou em solfejo (`Mi`); o app converte. Ao abrir a música, ele já seleciona o botão desse tom (marcado com ★), se existir áudio nesse tom.
+- **`letraArquivo`** (opcional) é o caminho de um arquivo de texto com a letra, por exemplo `letras/o-filho-de-deus.txt`. É o jeito mais fácil: crie a pasta `public/letras/`, salve a letra no Bloco de Notas com o nome do arquivo (codificação **UTF-8**, para manter os acentos) e as quebras de linha são respeitadas. Se o arquivo não existir, o app mostra "Letra ainda não cadastrada".
+- **`letra`** pode ser um texto (com `\n` para quebrar linha) ou uma lista, em que cada item é uma linha do trecho. Se ficar vazia (`""`), o app mostra "Letra ainda não cadastrada".
 - Cuidado com vírgulas: entre itens vai vírgula, depois do último não. Se o site mostrar "Não foi possível carregar", cole o JSON em https://jsonlint.com para achar o erro.
-
-> A pasta `public/audio/exemplo` e as duas músicas de exemplo do `musicas.json` são só para teste. Apague-as quando cadastrar as suas.
 
 ## Converter os áudios do iPhone (.qta) e reduzir o tamanho
 

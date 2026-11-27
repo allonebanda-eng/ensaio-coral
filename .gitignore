@@ -134,3 +134,9 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Zips baixados do Drive (não enviar ao GitHub)
+*.zip
+
+# Documento com as letras (não enviar ao GitHub; use public/letras/*.txt)
+letras.docx

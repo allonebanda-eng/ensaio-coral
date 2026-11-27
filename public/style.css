@@ -107,6 +107,19 @@ select:focus-visible,
   font-weight: 600;
 }
 
+.info-musica {
+  flex: 1 1 100%;
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+.info-musica[hidden] { display: none; }
+.info-musica strong { color: var(--texto); }
+
+/* Estrela no botão do tom do líder */
+.botao-tom .estrela { color: #fbbf24; margin-left: 6px; }
+
 /* ---------- Conteúdo ---------- */
 .conteudo {
   max-width: 1400px;
@@ -174,6 +187,11 @@ select:focus-visible,
   color: var(--texto);
   font-size: 1.05rem;
   white-space: pre-line;   /* respeita as quebras de linha da letra */
+}
+
+.col-letra.sem-letra {
+  color: var(--texto-suave);
+  font-style: italic;
 }
 
 .celula {
