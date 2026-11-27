@@ -1,0 +1,221 @@
+{
+  "musicas": [
+    {
+      "id": "exemplo",
+      "titulo": "Música de Exemplo (apague depois)",
+      "trechos": [
+        {
+          "id": 1,
+          "letra": [
+            "Canta com alegria,",
+            "canta comigo, irmão"
+          ],
+          "audios": [
+            {
+              "naipe": "tenor",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/01-tenor-la.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/01-contralto-la.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/01-soprano-la.wav"
+            },
+            {
+              "naipe": "tenor",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/01-tenor-mi.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/01-contralto-mi.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/01-soprano-mi.wav"
+            },
+            {
+              "naipe": "outras",
+              "tom": "Lá",
+              "rotulo": "Contralto + Soprano",
+              "arquivo": "audio/exemplo/01-outras-la.wav"
+            },
+            {
+              "naipe": "original",
+              "arquivo": "audio/exemplo/01-original.wav"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "letra": [
+            "Que a voz de todos nós",
+            "se una numa só canção"
+          ],
+          "audios": [
+            {
+              "naipe": "tenor",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/02-tenor-la.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/02-contralto-la.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/02-soprano-la.wav"
+            },
+            {
+              "naipe": "tenor",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/02-tenor-mi.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/02-contralto-mi.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/02-soprano-mi.wav"
+            },
+            {
+              "naipe": "outras",
+              "tom": "Lá",
+              "rotulo": "Uníssono",
+              "arquivo": "audio/exemplo/02-outras-la.wav"
+            },
+            {
+              "naipe": "original",
+              "arquivo": "audio/exemplo/02-original.wav"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "letra": [
+            "Louvemos juntos hoje",
+            "com todo o coração"
+          ],
+          "audios": [
+            {
+              "naipe": "tenor",
+              "tom": "Lá",
+              "rotulo": "Tenor 1",
+              "arquivo": "audio/exemplo/03-tenor-la.wav"
+            },
+            {
+              "naipe": "tenor",
+              "tom": "Lá",
+              "rotulo": "Tenor 2",
+              "arquivo": "audio/exemplo/03-tenor-la-b.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Lá",
+              "arquivo": "audio/exemplo/03-contralto-la.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Lá",
+              "rotulo": "Soprano 1",
+              "arquivo": "audio/exemplo/03-soprano-la.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Lá",
+              "rotulo": "Soprano 2",
+              "arquivo": "audio/exemplo/03-soprano-la-b.wav"
+            },
+            {
+              "naipe": "tenor",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/03-tenor-mi.wav"
+            },
+            {
+              "naipe": "contralto",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/03-contralto-mi.wav"
+            },
+            {
+              "naipe": "soprano",
+              "tom": "Mi",
+              "arquivo": "audio/exemplo/03-soprano-mi.wav"
+            },
+            {
+              "naipe": "original",
+              "arquivo": "audio/exemplo/03-original.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exemplo-sem-tom",
+      "titulo": "Outra Música de Exemplo (sem tons)",
+      "trechos": [
+        {
+          "id": 1,
+          "letra": [
+            "Primeiro trecho da",
+            "segunda música"
+          ],
+          "audios": [
+            {
+              "naipe": "tenor",
+              "arquivo": "audio/exemplo-sem-tom/01-tenor.wav"
+            },
+            {
+              "naipe": "contralto",
+              "arquivo": "audio/exemplo-sem-tom/01-contralto.wav"
+            },
+            {
+              "naipe": "soprano",
+              "arquivo": "audio/exemplo-sem-tom/01-soprano.wav"
+            },
+            {
+              "naipe": "original",
+              "arquivo": "audio/exemplo-sem-tom/01-original.wav"
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "letra": [
+            "Segundo trecho da",
+            "segunda música"
+          ],
+          "audios": [
+            {
+              "naipe": "tenor",
+              "arquivo": "audio/exemplo-sem-tom/02-tenor.wav"
+            },
+            {
+              "naipe": "contralto",
+              "arquivo": "audio/exemplo-sem-tom/02-contralto.wav"
+            },
+            {
+              "naipe": "soprano",
+              "arquivo": "audio/exemplo-sem-tom/02-soprano.wav"
+            },
+            {
+              "naipe": "original",
+              "arquivo": "audio/exemplo-sem-tom/02-original.wav"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

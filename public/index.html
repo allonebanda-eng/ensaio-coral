@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1115">
+  <title>Ensaio Coral</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%BC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <h1>🎼 Ensaio Coral</h1>
+
+      <!-- Menu para escolher a música -->
+      <label class="campo">
+        <span>Música</span>
+        <select id="menu-musicas" aria-label="Escolher música"></select>
+      </label>
+
+      <!-- Botões de tom (criados pelo script.js conforme os áudios cadastrados) -->
+      <div class="campo" id="area-tons" hidden>
+        <span>Tom</span>
+        <div id="botoes-tons" class="botoes-tons" role="group" aria-label="Escolher tom"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="conteudo">
+    <p id="mensagem" class="mensagem">Carregando…</p>
+
+    <!-- Tabela de trechos (montada pelo script.js) -->
+    <section id="tabela" class="tabela" hidden>
+      <div class="linha cabecalho">
+        <div class="col-id">ID</div>
+        <div class="col-letra">Letra da música</div>
+        <div class="col-naipe tenor">Tenor</div>
+        <div class="col-naipe contralto">Contralto</div>
+        <div class="col-naipe soprano">Soprano</div>
+        <div class="col-naipe outras">Outras faixas</div>
+        <div class="col-naipe original">Original</div>
+      </div>
+      <div id="linhas"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

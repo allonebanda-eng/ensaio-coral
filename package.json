@@ -1,0 +1,15 @@
+{
+  "name": "ensaio-coral",
+  "version": "1.0.0",
+  "description": "Letras de músicas por trecho com os áudios de cada naipe do coral",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
