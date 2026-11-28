@@ -31,11 +31,7 @@ body {
 
 /* ---------- Topo ---------- */
 .topo {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: rgba(15, 17, 21, 0.92);
-  backdrop-filter: blur(8px);
+  background: var(--fundo, #0f1115);
   border-bottom: 1px solid var(--borda);
 }
 
@@ -249,7 +245,7 @@ select:focus-visible,
 @media (min-width: 1101px) {
   .linha:not(.cabecalho) .celula {
     position: sticky;
-    top: 176px;
+    top: 12px;
   }
 }
 
