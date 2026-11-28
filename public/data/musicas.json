@@ -5,7 +5,7 @@
       "titulo": "Eis dos Anjos",
       "lider": "Mari",
       "tomLider": "D",
-      "menu": "Eis dos Anjos (D) - Mari",
+      "menu": "Eis dos Anjos",
       "letraArquivo": "letras/Eis dos Anjos.txt",
       "audios": [
         {
@@ -42,7 +42,7 @@
       "titulo": "Cantai que o Salvador Chegou",
       "lider": "Danilo",
       "tomLider": "E",
-      "menu": "Cantai que o Salvador chegou (E) - Dan",
+      "menu": "Cantai que o Salvador chegou",
       "letraArquivo": "letras/Cantai que o Salvador Chegou.txt",
       "audios": [
         {
@@ -121,7 +121,7 @@
       "titulo": "O Filho de Deus",
       "lider": "Danilo",
       "tomLider": "A",
-      "menu": "O Filho de Deus (A) - Dan",
+      "menu": "O Filho de Deus",
       "letraArquivo": "letras/O filho de Deus.txt",
       "audios": [
         {
@@ -152,7 +152,7 @@
       "titulo": "Ó Noite Santa",
       "lider": "Rafa",
       "tomLider": "F",
-      "menu": "Ó Noite Santa (F) - Rafa",
+      "menu": "Ó Noite Santa",
       "letraArquivo": "letras/O noite Santa.txt",
       "audios": [
         {
@@ -183,7 +183,7 @@
       "titulo": "Ó Vinde Adoremos",
       "lider": "Rafa",
       "tomLider": "B",
-      "menu": "Ó Vinde Adoremos (B) - Rafa",
+      "menu": "Ó Vinde Adoremos",
       "letraArquivo": "letras/O vinde adoremos.txt",
       "audios": [
         {
