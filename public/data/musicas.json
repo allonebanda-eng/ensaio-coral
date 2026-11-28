@@ -1,10 +1,48 @@
 {
   "musicas": [
     {
+      "id": "eis-dos-anjos",
+      "titulo": "Eis dos Anjos",
+      "lider": "Mari",
+      "tomLider": "D",
+      "menu": "Eis dos Anjos (D) - Mari",
+      "letraArquivo": "letras/Eis dos Anjos.txt",
+      "audios": [
+        {
+          "naipe": "tenor",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/tenor-re.mp3"
+        },
+        {
+          "naipe": "contralto",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/contralto-re.mp3"
+        },
+        {
+          "naipe": "soprano",
+          "tom": "Ré",
+          "arquivo": "audio/eis-dos-anjos/soprano-re.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Ré",
+          "rotulo": "Coral Altomonte",
+          "arquivo": "audio/eis-dos-anjos/outras-re-coral-altomonte.mp3"
+        },
+        {
+          "naipe": "outras",
+          "tom": "Ré",
+          "rotulo": "Todos",
+          "arquivo": "audio/eis-dos-anjos/outras-re-todos.mp3"
+        }
+      ]
+    },
+    {
       "id": "cantai-que-o-salvador-chegou",
       "titulo": "Cantai que o Salvador Chegou",
       "lider": "Danilo",
       "tomLider": "E",
+      "menu": "Cantai que o Salvador chegou (E) - Dan",
       "letraArquivo": "letras/Cantai que o Salvador Chegou.txt",
       "audios": [
         {
@@ -83,6 +121,7 @@
       "titulo": "O Filho de Deus",
       "lider": "Danilo",
       "tomLider": "A",
+      "menu": "O Filho de Deus (A) - Dan",
       "letraArquivo": "letras/O filho de Deus.txt",
       "audios": [
         {
@@ -109,46 +148,11 @@
       ]
     },
     {
-      "id": "eis-dos-anjos",
-      "titulo": "Eis dos Anjos",
-      "lider": "Mari",
-      "tomLider": "D",
-      "letraArquivo": "letras/Eis dos Anjos.txt",
-      "audios": [
-        {
-          "naipe": "tenor",
-          "tom": "Ré",
-          "arquivo": "audio/eis-dos-anjos/tenor-re.mp3"
-        },
-        {
-          "naipe": "contralto",
-          "tom": "Ré",
-          "arquivo": "audio/eis-dos-anjos/contralto-re.mp3"
-        },
-        {
-          "naipe": "soprano",
-          "tom": "Ré",
-          "arquivo": "audio/eis-dos-anjos/soprano-re.mp3"
-        },
-        {
-          "naipe": "outras",
-          "tom": "Ré",
-          "rotulo": "Coral Altomonte",
-          "arquivo": "audio/eis-dos-anjos/outras-re-coral-altomonte.mp3"
-        },
-        {
-          "naipe": "outras",
-          "tom": "Ré",
-          "rotulo": "Todos",
-          "arquivo": "audio/eis-dos-anjos/outras-re-todos.mp3"
-        }
-      ]
-    },
-    {
       "id": "o-noite-santa",
       "titulo": "Ó Noite Santa",
       "lider": "Rafa",
       "tomLider": "F",
+      "menu": "Ó Noite Santa (F) - Rafa",
       "letraArquivo": "letras/O noite Santa.txt",
       "audios": [
         {
@@ -179,6 +183,7 @@
       "titulo": "Ó Vinde Adoremos",
       "lider": "Rafa",
       "tomLider": "B",
+      "menu": "Ó Vinde Adoremos (B) - Rafa",
       "letraArquivo": "letras/O vinde adoremos.txt",
       "audios": [
         {

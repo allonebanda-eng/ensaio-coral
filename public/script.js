@@ -64,10 +64,11 @@ async function carregar() {
   }
 
   // Preenche o menu de músicas
-  musicas.forEach((m) => {
+  musicas.forEach((m, i) => {
     const opcao = document.createElement('option');
     opcao.value = m.id;
-    opcao.textContent = m.titulo;
+    // Setlist em ordem: "1. Título (tom) - líder". O campo "menu" do JSON tem o texto sem o número.
+    opcao.textContent = (i + 1) + '. ' + (m.menu || m.titulo);
     menuMusicas.appendChild(opcao);
   });
 
