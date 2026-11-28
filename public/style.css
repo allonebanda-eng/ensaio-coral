@@ -180,7 +180,7 @@ select:focus-visible,
 
 .col-id {
   font-weight: 700;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   color: var(--texto-suave);
   text-align: center;
 }
@@ -263,10 +263,11 @@ select:focus-visible,
     text-align: left;
     background: none !important;
     padding: 0 !important;
-    font-size: 0.9rem;
+    font-size: 1.4rem;
+    color: var(--texto);
   }
 
-  .col-id::before { content: "Trecho "; font-weight: 400; }
+  .col-id::before { content: "Trecho "; font-weight: 700; }
   .col-id:empty { display: none; }
 
   .col-letra {
