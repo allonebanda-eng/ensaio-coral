@@ -190,9 +190,11 @@ function dividirPorMarcadores(texto) {
   const blocos = [];
   let atual = null;
   texto.split(/\r?\n/).forEach((linha) => {
-    const marcador = linha.match(/^\s*\[\s*ID\s*(\d+)\s*\]\s*$/i);
-    if (marcador) {
-      atual = { id: Number(marcador[1]), linhas: [] };
+    // Linha só com marcadores: "[ID1]" ou vários juntos, como "[ID1] e [ID2]" (aceita e , + &)
+    const ids = [...linha.matchAll(/\[\s*ID\s*(\d+)\s*\]/gi)].map((m) => Number(m[1]));
+    const resto = linha.replace(/\[\s*ID\s*\d+\s*\]/gi, '').replace(/[\s,;+&]|\be\b/gi, '');
+    if (ids.length > 0 && resto === '') {
+      atual = { ids: ids, linhas: [] };
       blocos.push(atual);
     } else if (atual) {
       // Qualquer texto entre [colchetes] é só anotação sua: nunca vai para o site
@@ -201,7 +203,7 @@ function dividirPorMarcadores(texto) {
       atual.linhas.push(limpa);
     }
   });
-  return blocos.map((b) => ({ id: b.id, letra: b.linhas.join('\n').trim() }));
+  return blocos.map((b) => ({ ids: b.ids, letra: b.linhas.join('\n').trim() }));
 }
 
 // Monta as linhas da tabela: { id, letra, audios, aviso?, rotulo? }
@@ -219,14 +221,15 @@ function montarTrechos(musica, texto) {
   const resultado = [];
   blocos.forEach((bloco) => {
     resultado.push({
-      id: bloco.id,
+      id: bloco.ids.join(' e '),     // "1" ou "1 e 2"
+      multi: bloco.ids.length > 1,
       letra: bloco.letra,
-      audios: indexados.filter((a) => a.trecho === bloco.id)
+      audios: indexados.filter((a) => bloco.ids.includes(a.trecho))
     });
   });
 
   // Áudios com _IDn que não têm [IDn] na letra: mostra para você perceber o erro de digitação
-  const idsDaLetra = blocos.map((b) => b.id);
+  const idsDaLetra = blocos.reduce((todos, b) => todos.concat(b.ids), []);
   const idsSoNosAudios = [...new Set(indexados.map((a) => a.trecho))].filter((id) => !idsDaLetra.includes(id));
   idsSoNosAudios.sort((a, b) => a - b).forEach((id) => {
     resultado.push({
@@ -289,7 +292,7 @@ function desenharTabela() {
 
     // ID do trecho (vazio na linha "Música inteira")
     const colId = document.createElement('div');
-    colId.className = 'col-id';
+    colId.className = 'col-id' + (trecho.multi ? ' multi' : '');
     colId.textContent = trecho.id;
     linha.appendChild(colId);
 
