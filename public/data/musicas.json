@@ -3,8 +3,8 @@
     {
       "id": "eis-dos-anjos",
       "titulo": "Eis dos Anjos",
-      "lider": "Mari",
-      "tomLider": "D",
+      "lider": "Leticia",
+      "tomLider": "A",
       "menu": "Eis dos Anjos",
       "letraArquivo": "letras/Eis dos Anjos.txt",
       "audios": [
@@ -230,6 +230,24 @@
           "arquivo": "audio/o-vinde-adoremos/outras-mi-unissono.mp3"
         }
       ]
+    },
+    {
+      "id": "o-que-tua-gloria-fez-comigo",
+      "titulo": "O que tua glória fez comigo",
+      "menu": "O que tua glória fez comigo",
+      "letraArquivo": "letras/O que tua glória fez comigo.txt",
+      "audios": [],
+      "lider": "Valente",
+      "tomLider": "D"
+    },
+    {
+      "id": "grande-e-o-senhor",
+      "titulo": "Grande é o Senhor",
+      "menu": "Grande é o Senhor",
+      "letraArquivo": "letras/Grande e o Senhor.txt",
+      "audios": [],
+      "lider": "Leticia",
+      "tomLider": "E"
     }
   ]
 }
