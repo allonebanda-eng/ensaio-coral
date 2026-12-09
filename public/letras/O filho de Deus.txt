@@ -1,23 +1,31 @@
-[ID1]
+[ID1] 
+No princípio era o Verbo
+E o Verbo era Deus
+Eis que o Verbo se fez carne
+E viveu entre nós
+
+Cheio de graça e verdade
+A vida e a luz dos homens
+
+[ID2]
 Vinde e cantemos
 A esperança
 Hoje transborda
 A Ele dai glória
 Eis que uma luz brilhou
 Nasceu o Salvador
-O Filho de Deus
-
-[ID2]
-Aleluia
-Aleluia
-Aleluia
-O Filho de Deus
-Aleluia
-Aleluia
-Aleluia
 O Filho de Deus
 
 [ID3]
+O povo que andava em trevas
+Viu uma grande luz
+Paz entre todos na terra
+Já nasceu Jesus
+
+Cheio de graça e verdade
+A vida e a luz dos homens
+
+[ID4]
 Vinde e cantemos
 A esperança
 Hoje transborda
@@ -25,3 +33,14 @@ A Ele dai glória
 Eis que uma luz brilhou
 Nasceu o Salvador
 O Filho de Deus
+
+[ID5]
+Aleluia
+Aleluia
+Aleluia
+O Filho de Deus
+Aleluia
+Aleluia
+Aleluia
+O Filho de Deus
+
