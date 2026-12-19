@@ -60,7 +60,23 @@ function interpretar(nomeArquivo) {
   const achouTom = n.match(/\b(do|re|mi|fa|sol|la|si)([#b])?(?![a-z0-9])/);
   if (achouTom) tom = TONS[achouTom[1]] + (achouTom[2] || '');
 
-  return { naipe, tom, trecho, rotulo, semId };
+  // Data da gravação (opcional), usada para deixar o áudio mais recente em cima:
+  //   "ensaio-1412" = ensaio de 14/12 (também mostra o rótulo "ensaio 14/12" acima do player)
+  //   qualquer outro DDMM no nome (ex.: "mi-1508") só ordena, sem rótulo novo
+  let ordem = 0;
+  let ensaio = false;
+  const achouEnsaio = n.match(/ensaio[\s-]*(0[1-9]|[12]\d|3[01])(0[1-9]|1[0-2])(?!\d)/);
+  const achouData = n.match(/(?<!\d)(0[1-9]|[12]\d|3[01])(0[1-9]|1[0-2])(?!\d)/);
+  if (achouEnsaio) {
+    ensaio = true;
+    ordem = Number(achouEnsaio[2]) * 100 + Number(achouEnsaio[1]);
+    const dataTexto = `ensaio ${achouEnsaio[1]}/${achouEnsaio[2]}`;
+    rotulo = rotulo ? `${rotulo} · ${dataTexto}` : dataTexto;
+  } else if (achouData) {
+    ordem = Number(achouData[2]) * 100 + Number(achouData[1]);
+  }
+
+  return { naipe, tom, trecho, rotulo, semId, ordem, ensaio };
 }
 
 const resultado = {};
@@ -80,6 +96,7 @@ if (fs.existsSync(PASTA_AUDIO)) {
 
     // Vários áudios no mesmo naipe/tom/trecho? Usa o nome do arquivo como rótulo para diferenciar.
     const contagem = {};
+    const vistos = {};
     itens.forEach((i) => { const k = [i.naipe, i.tom, i.trecho, i.rotulo].join('|'); contagem[k] = (contagem[k] || 0) + 1; });
 
     resultado[pasta.name] = itens
@@ -87,8 +104,14 @@ if (fs.existsSync(PASTA_AUDIO)) {
         const k = [i.naipe, i.tom, i.trecho, i.rotulo].join('|');
         const item = { trecho: i.trecho, naipe: i.naipe };
         if (i.tom) item.tom = i.tom;
-        const rotulo = contagem[k] > 1 ? i.semId : i.rotulo;
+        let rotulo = i.rotulo;
+        if (contagem[k] > 1) {
+          // dois ou mais no mesmo lugar: "ensaio 14/12 (1)", "(2)"…; os demais usam o nome do arquivo
+          vistos[k] = (vistos[k] || 0) + 1;
+          rotulo = i.ensaio ? `${i.rotulo} (${vistos[k]})` : i.semId;
+        }
         if (rotulo) item.rotulo = rotulo;
+        if (i.ordem) item.ordem = i.ordem;
         item.arquivo = 'audio/' + encodeURIComponent(pasta.name) + '/' + encodeURIComponent(i.arquivo);
         return item;
       })

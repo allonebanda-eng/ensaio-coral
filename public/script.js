@@ -324,6 +324,9 @@ function desenharTabela() {
 
 // Cria a célula de um naipe com um player para cada áudio
 function criarCelula(naipe, audios) {
+  // Áudio mais recente (data no nome do arquivo) sempre em cima; sem data fica por último
+  audios = audios.slice().sort((a, b) => (b.ordem || 0) - (a.ordem || 0));
+  const algumRotulo = audios.some((a) => a.rotulo);
   const celula = document.createElement('div');
   celula.className = 'celula ' + naipe.chave + (audios.length === 0 ? ' vazia' : '');
   celula.dataset.label = naipe.nome;
@@ -336,7 +339,7 @@ function criarCelula(naipe, audios) {
     // se houver mais de um áudio na célula, numera para diferenciar.
     let rotulo = info.rotulo;
     if (!rotulo && naipe.chave === 'outras') rotulo = 'Faixa extra';
-    if (!rotulo && audios.length > 1) rotulo = 'Áudio ' + (i + 1);
+    if (!rotulo && audios.length > 1 && !algumRotulo) rotulo = 'Áudio ' + (i + 1);
     if (rotulo) {
       const texto = document.createElement('span');
       texto.className = 'rotulo';
